@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T20:53:00.460Z",
+  "generatedAt": "2026-12-05T20:54:43.678Z",
   "count": 95,
   "version": 3,
   "imagePipeline": {
-    "downloaded": 403,
-    "cached": 0,
+    "downloaded": 0,
+    "cached": 403,
     "failed": 0,
-    "compressionSavedKB": 65689
+    "compressionSavedKB": 0
   },
   "imageAudit": {
     "totalImages": 402,
