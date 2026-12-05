@@ -1510,7 +1510,7 @@ function buildOrganizationLd() {
     description: 'Grossiste en prêt-à-porter féminin basé à Aubervilliers, près de Paris. Catalogue très large renouvelé en continu, prix de gros très attractifs pour boutiques indépendantes. Minimum de commande 100€ HT.',
     url: `${SITE_ORIGIN}${SITE_BASE}/`,
     telephone: '+33686729311',
-    email: 'giorgia93300@gmail.com',
+    email: 'contact@giorgiaparis.com',
     foundingDate: '2007',
     priceRange: '€€',
     address: {
@@ -3535,7 +3535,7 @@ function renderContactJsonLd() {
     '@id': `${url}#faq`,
     mainEntity: [
       ['Comment passer ma première commande chez GIORGIA paris ?',
-       'Contactez notre équipe par WhatsApp au +33 6 86 72 93 11 ou par email à giorgia93300@gmail.com en précisant votre boutique (nom, ville, site ou Instagram). Nous vous partagerons le catalogue complet et les disponibilités en temps réel. La première commande est possible dès 100 € HT.'],
+       'Contactez notre équipe par WhatsApp au +33 6 86 72 93 11 ou par email à contact@giorgiaparis.com en précisant votre boutique (nom, ville, site ou Instagram). Nous vous partagerons le catalogue complet et les disponibilités en temps réel. La première commande est possible dès 100 € HT.'],
       ['Puis-je voir les collections avant de commander ?',
        'Oui. Notre showroom d\'Aubervilliers vous accueille sur rendez-vous pour voir la collection en physique. Nous pouvons également vous envoyer des photos ou vidéos complémentaires par WhatsApp sur les pièces qui vous intéressent.'],
       ['Quels sont les délais de livraison ?',
